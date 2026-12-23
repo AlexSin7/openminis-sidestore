@@ -1,0 +1,26 @@
+{
+  "name": "OpenMinis · Basic",
+  "identifier": "io.github.alexsin7.openminis.basic",
+  "apps": [
+    {
+      "name": "OpenMinis · Basic",
+      "bundleIdentifier": "com.openminis.app",
+      "developerName": "OpenMinis",
+      "localizedDescription": "仅主程序，占 1 个 App ID。使用官方自签 IPA，包含测试版。切换签名方式前请先导出备份。",
+      "iconURL": "https://avatars.githubusercontent.com/OpenMinis",
+      "versions": [
+        {
+          "version": "1.17",
+          "buildVersion": "16",
+          "date": "2026-12-13T15:41:59Z",
+          "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build16/Minis-1.17-16-basic-jit.ipa",
+          "size": 130213280,
+          "sha256": "12f117af5f1257c984443c2c31e683a3c96e2543dd33fe75b2518be1bd9374a7",
+          "minOSVersion": "16.0",
+          "localizedDescription": "Minis for iOS 1.17 beta (build 16) · 仅主程序，占 1 个 App ID。\nhttps://github.com/OpenMinis/OpenMinis/releases/tag/ios-v1.17-beta-build16"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
