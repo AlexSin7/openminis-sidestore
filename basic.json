@@ -11,13 +11,13 @@
       "versions": [
         {
           "version": "1.17",
-          "buildVersion": "16",
-          "date": "2026-12-13T15:41:59Z",
-          "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build16/Minis-1.17-16-basic-jit.ipa",
-          "size": 130213280,
-          "sha256": "12f117af5f1257c984443c2c31e683a3c96e2543dd33fe75b2518be1bd9374a7",
+          "buildVersion": "30",
+          "date": "2026-12-24T16:53:41Z",
+          "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build30/Minis-1.17-30-basic-jit.ipa",
+          "size": 169334443,
+          "sha256": "c92530e54845f8b5163b3737890d2782993696b70978a7cb832a37749fae8234",
           "minOSVersion": "16.0",
-          "localizedDescription": "Minis for iOS 1.17 beta (build 16) · 仅主程序，占 1 个 App ID。\nhttps://github.com/OpenMinis/OpenMinis/releases/tag/ios-v1.17-beta-build16"
+          "localizedDescription": "Minis for iOS 1.17 beta (build 30) · 仅主程序，占 1 个 App ID。\nhttps://github.com/OpenMinis/OpenMinis/releases/tag/ios-v1.17-beta-build30"
         }
       ]
     }
